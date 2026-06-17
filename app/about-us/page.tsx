@@ -2,7 +2,7 @@ export default function AboutUsPage() {
     return (
         <main className="flex flex-col gap-4 w-full items-center justify-center">
             <strong className="text-2xl">History</strong>
-            <ul className="list-none list-inside">
+            <ul className="list-none list-inside max-w-[90vw]">
                 <li>
                     Aeronautical Development Agency (ADA) is a Society under the Department of
                     Defence Research and Development, Ministry of Defence, Government of India.
@@ -28,7 +28,7 @@ export default function AboutUsPage() {
                 General of ADA. He also holds the post of the Chairman - Governing Body.
             </p>
             <strong className="text-2xl">Light Combat Aircraft (LCA) - Tejas Programme</strong>
-            <ul>
+            <ul className="max-w-[90vw]">
                 <li>
                     The LCA is being designed and developed with ADA as the nodal agency and
                     with the participation of more than 100 work-centres spread all over the country.
